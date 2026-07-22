@@ -1,0 +1,1 @@
+# curso-cloud-formatec-lucasastesiano-c2-2026
